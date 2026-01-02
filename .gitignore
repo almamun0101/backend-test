@@ -1,0 +1,33 @@
+# Node.js files
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Environment / config files
+.env
+.env.*
+config/
+config.json
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.webp
+
+# Media files
+*.mp4
+*.mp3
+*.wav
+*.avi
+*.mov
+*.mkv
+
+# Image / media folders (optional)
+images/
+media/
+uploads/
+assets/
+
